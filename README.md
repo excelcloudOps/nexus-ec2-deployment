@@ -88,6 +88,10 @@ Logs:
 
 Systemd service:
   /etc/systemd/system/nexus.service
+
+Run this after script complete
+sudo chown -R nexus:nexus /opt/sonatype
+sudo chown -R nexus:nexus /opt/sonatype-work
 ```
 
 ## Service commands
